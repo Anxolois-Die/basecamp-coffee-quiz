@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estilo 1: Jugueton y Colorido</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Nunito', sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+  .card { background: white; border-radius: 24px; padding: 48px; max-width: 600px; width: 100%; box-shadow: 0 20px 60px rgba(0,0,0,0.15); text-align: center; }
+  h1 { font-family: 'Fredoka One', cursive; font-size: 28px; color: #764ba2; margin-bottom: 8px; }
+  .subtitle { color: #999; font-size: 14px; margin-bottom: 32px; }
+  .question { font-size: 20px; font-weight: 700; color: #333; margin-bottom: 24px; }
+  .options { display: flex; flex-direction: column; gap: 12px; }
+  .option { background: #f8f4ff; border: 2px solid #e8dcf8; border-radius: 16px; padding: 16px 20px; font-size: 16px; cursor: pointer; transition: all 0.2s; text-align: left; font-weight: 600; color: #555; }
+  .option:hover { background: #764ba2; color: white; border-color: #764ba2; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(118,75,162,0.3); }
+  .progress { margin-top: 32px; display: flex; gap: 8px; justify-content: center; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; background: #e8dcf8; }
+  .dot.active { background: #764ba2; }
+  .label { position: fixed; top: 20px; left: 50%; transform: translateX(-50%); background: #764ba2; color: white; padding: 8px 20px; border-radius: 20px; font-weight: 700; font-size: 14px; }
+</style>
+</head>
+<body>
+  <div class="label">ESTILO 1: Jugueton y Colorido</div>
+  <div class="card">
+    <h1>Descubre Tu Personalidad Cafetera</h1>
+    <p class="subtitle">BASECAMP COFFEE</p>
+    <p class="question">Si fueras un personaje de una serie, serias...</p>
+    <div class="options">
+      <div class="option">El heroe que lidera la mision</div>
+      <div class="option">El que siempre tiene snacks</div>
+      <div class="option">El critico de cine del grupo</div>
+      <div class="option">El que pide postre antes de cenar</div>
+    </div>
+    <div class="progress">
+      <div class="dot active"></div>
+      <div class="dot active"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+</body>
+</html>

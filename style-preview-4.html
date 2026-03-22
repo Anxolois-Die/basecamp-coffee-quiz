@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estilo 4: Calido y Acogedor</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@400;600&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Source Sans 3', sans-serif; background: linear-gradient(180deg, #f5ebe0 0%, #d5c4a1 100%); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+  .card { background: #fffcf7; border-radius: 20px; padding: 48px; max-width: 580px; width: 100%; box-shadow: 0 8px 32px rgba(139,109,71,0.12); }
+  h1 { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; color: #5c3d2e; margin-bottom: 4px; }
+  .subtitle { color: #b8956a; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 36px; font-weight: 600; }
+  .question { font-size: 19px; font-weight: 600; color: #4a3728; margin-bottom: 24px; line-height: 1.5; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .option { background: #faf5ed; border: 2px solid #e8dcc8; border-radius: 14px; padding: 16px 20px; font-size: 16px; cursor: pointer; transition: all 0.2s; color: #6b5240; font-weight: 600; }
+  .option:hover { background: #5c3d2e; color: #fffcf7; border-color: #5c3d2e; }
+  .progress { margin-top: 32px; display: flex; gap: 8px; justify-content: center; align-items: center; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: #e8dcc8; }
+  .dot.active { background: #5c3d2e; width: 24px; border-radius: 5px; }
+  .emoji { font-size: 32px; text-align: center; margin-bottom: 16px; }
+  .label { position: fixed; top: 20px; left: 50%; transform: translateX(-50%); background: #5c3d2e; color: #fffcf7; padding: 8px 20px; border-radius: 20px; font-weight: 600; font-size: 14px; }
+</style>
+</head>
+<body>
+  <div class="label">ESTILO 4: Calido y Acogedor</div>
+  <div class="card">
+    <div class="emoji">&#9749;</div>
+    <h1>Tu Personalidad Cafetera</h1>
+    <p class="subtitle">Basecamp Coffee</p>
+    <p class="question">Si fueras un personaje de una serie, serias...</p>
+    <div class="options">
+      <div class="option">El heroe que lidera la mision</div>
+      <div class="option">El que siempre tiene snacks</div>
+      <div class="option">El critico de cine del grupo</div>
+      <div class="option">El que pide postre antes de cenar</div>
+    </div>
+    <div class="progress">
+      <div class="dot active"></div>
+      <div class="dot active"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+</body>
+</html>

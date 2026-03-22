@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estilo 2: Minimal y Limpio</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', sans-serif; background: #fafafa; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+  .card { background: white; border-radius: 8px; padding: 56px 48px; max-width: 560px; width: 100%; border: 1px solid #eee; }
+  h1 { font-size: 24px; font-weight: 300; color: #111; margin-bottom: 4px; letter-spacing: -0.5px; }
+  .subtitle { color: #bbb; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 48px; }
+  .question { font-size: 18px; font-weight: 500; color: #222; margin-bottom: 32px; line-height: 1.5; }
+  .options { display: flex; flex-direction: column; gap: 8px; }
+  .option { border: 1px solid #e5e5e5; border-radius: 4px; padding: 14px 18px; font-size: 15px; cursor: pointer; transition: all 0.15s; color: #555; font-weight: 400; }
+  .option:hover { border-color: #111; color: #111; background: #fafafa; }
+  .progress-bar { margin-top: 48px; height: 2px; background: #eee; border-radius: 1px; }
+  .progress-fill { height: 100%; width: 40%; background: #111; border-radius: 1px; }
+  .progress-text { margin-top: 8px; font-size: 12px; color: #bbb; }
+  .label { position: fixed; top: 20px; left: 50%; transform: translateX(-50%); background: #111; color: white; padding: 8px 20px; border-radius: 20px; font-weight: 500; font-size: 14px; }
+</style>
+</head>
+<body>
+  <div class="label">ESTILO 2: Minimal y Limpio</div>
+  <div class="card">
+    <h1>Tu personalidad cafetera</h1>
+    <p class="subtitle">Basecamp Coffee</p>
+    <p class="question">Si fueras un personaje de una serie, serias...</p>
+    <div class="options">
+      <div class="option">El heroe que lidera la mision</div>
+      <div class="option">El que siempre tiene snacks</div>
+      <div class="option">El critico de cine del grupo</div>
+      <div class="option">El que pide postre antes de cenar</div>
+    </div>
+    <div class="progress-bar"><div class="progress-fill"></div></div>
+    <p class="progress-text">Pregunta 2 de 5</p>
+  </div>
+</body>
+</html>

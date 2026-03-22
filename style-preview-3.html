@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estilo 3: Audaz y Dramatico</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Space Grotesk', sans-serif; background: #0a0a0a; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+  .card { background: #151515; border-radius: 16px; padding: 48px; max-width: 600px; width: 100%; border: 1px solid #2a2a2a; }
+  h1 { font-size: 28px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+  .subtitle { color: #d4a574; font-size: 12px; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 40px; font-weight: 500; }
+  .question { font-size: 20px; font-weight: 500; color: #e0e0e0; margin-bottom: 28px; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .option { background: #1e1e1e; border: 1px solid #333; border-radius: 12px; padding: 16px 20px; font-size: 16px; cursor: pointer; transition: all 0.2s; color: #aaa; font-weight: 500; }
+  .option:hover { background: #d4a574; color: #0a0a0a; border-color: #d4a574; transform: scale(1.02); }
+  .progress { margin-top: 36px; display: flex; gap: 6px; }
+  .bar { flex: 1; height: 4px; border-radius: 2px; background: #2a2a2a; }
+  .bar.active { background: #d4a574; }
+  .label { position: fixed; top: 20px; left: 50%; transform: translateX(-50%); background: #d4a574; color: #0a0a0a; padding: 8px 20px; border-radius: 20px; font-weight: 700; font-size: 14px; }
+</style>
+</head>
+<body>
+  <div class="label">ESTILO 3: Audaz y Dramatico</div>
+  <div class="card">
+    <h1>Descubre tu cafe</h1>
+    <p class="subtitle">Basecamp Coffee</p>
+    <p class="question">Si fueras un personaje de una serie, serias...</p>
+    <div class="options">
+      <div class="option">El heroe que lidera la mision</div>
+      <div class="option">El que siempre tiene snacks</div>
+      <div class="option">El critico de cine del grupo</div>
+      <div class="option">El que pide postre antes de cenar</div>
+    </div>
+    <div class="progress">
+      <div class="bar active"></div>
+      <div class="bar active"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+  </div>
+</body>
+</html>
